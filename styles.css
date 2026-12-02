@@ -207,3 +207,39 @@ footer p:last-child {
         padding: 1.5rem;
     }
 }
+.support-page {
+    max-width: 58rem;
+    padding-top: 2rem;
+    overflow-wrap: anywhere;
+}
+
+.support-page > :last-child {
+    margin-bottom: 0;
+}
+
+.support-page a {
+    color: #493378;
+    text-underline-offset: 0.15em;
+}
+
+footer a {
+    color: white;
+    text-underline-offset: 0.15em;
+}
+
+.policy > section {
+    margin-bottom: 2rem;
+}
+
+.policy > section:last-child {
+    margin-bottom: 0;
+}
+
+.policy h2 {
+    font-size: 1.45rem;
+    margin-bottom: 0.8rem;
+}
+
+.policy p + p {
+    margin-top: 0.75rem;
+}
